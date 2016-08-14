@@ -10,7 +10,7 @@ It also re-hides display-while-occluded elements.
 
 ### Callback to extend reveal 
 
-A custom function can be executed after the occluded content has been revealed.  The function is passed to the occluder via the afterReveal property of the occluder settings object.  
+A [[custom function|Callbacks]] can be executed after the occluded content has been revealed.  The function is passed to the occluder via the afterReveal property of the occluder settings object.  
 
 For example: the callback can be used to update a charting engine to reflect restored data provider arrays.
 
