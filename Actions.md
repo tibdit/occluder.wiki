@@ -2,7 +2,7 @@
 
 The actions to perform on occlude are specified via the actions array passed in the occluder settings object.
 
-## Available actions
+### action types
 * text: occlude selected text nodes
 * link: occlude links in selected elements
 * class: occlude classes used to convey information
@@ -11,7 +11,7 @@ The actions to perform on occlude are specified via the actions array passed in 
 
 When affecting the DOM, actions are applied within objects matching a parent container selector.
 
-## Form
+### specifying the action list
 
 Each action is an object with defined contents.  Action objects are listed in the actions array property of an  occluderSettings object passed to the occluder.
 
@@ -30,6 +30,8 @@ var occluderSettings= {
     ]
 }
 ```
+
+## Actions 
 
 ### Text occlude action
 
@@ -99,6 +101,7 @@ var occluderSettings= {
 * Displays a the previously hidden DOM object while the content is occluded
 * Primary use is to show controls needed to reveal the occluded content
 * The specified object is inserted immediately after the first element that matches the provided selector within the parent container selector
+* see also [[Gatekeeping|Gatekeeping]]
 
 ```js
 {
