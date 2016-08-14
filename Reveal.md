@@ -2,7 +2,7 @@
 
 As content is occluded, the removed content is stored.
 
-The call to OCCLUDER.occlude() returns a function which is used to reveal the occluded content.
+The call to Occluder.occlude() returns a function which is used to reveal the occluded content.
 
 This function restores text nodes, links, classes, and data arrays to their previous state.
 
@@ -50,7 +50,7 @@ For example, towards the end of the sample automatically executed anonymous func
         tibbed= false;
     }
 
-    if (!tibbed) var revealer= OCCLUDER.occlude( occluderSettings);
+    if (!tibbed) var revealer= Occluder.occlude( occluderSettings);
 
     tibButton= document.getElementById( 'tib-button');
     tibButton.addEventListener( 'click', tib);
