@@ -4,11 +4,21 @@ As content is occluded, the removed content is stored.
 
 The call to OCCLUDER.occlude() returns a function which is used to reveal the occluded content.
 
-A custom function can be executed after the occluded content has been restored, e.g. to update a charting engine to reflect restored data provider arrays.
+This function restores text nodes, links, classes, and data arrays to their previous state.
 
-The function is passed to the occluder via the afterReveal property of the occluder settings object.
+It also re-hides display-while-occluded elements.
 
-It is recommended that OCCLUDER.occlude is called from within an anonymous closure, if revealing it should not be trivial.  i.e. Don't store the returned function somewhere easily and consistently accessible from the javascript global namespace.
+### Callback to extend reveal 
+
+A custom function can be executed after the occluded content has been revealed.  The function is passed to the occluder via the afterReveal property of the occluder settings object.  
+
+For example: the callback can be used to update a charting engine to reflect restored data provider arrays.
+
+### Preventing trivial bypass 
+
+It is recommended that OCCLUDER.occlude is called from within an anonymous closure, if revealing the occluded content should not be trivial.  
+
+i.e. Don't store the returned function somewhere consistently named and easily accessible from the global namespace.
 
 Typically, the revealer function will be called via a callback from the library used to gate access to the occluded content.
 
