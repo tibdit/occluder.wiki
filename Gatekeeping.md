@@ -1,11 +1,10 @@
 # gatekeeping DOM elements
 
-They can be anywhere in the document so long as that part of the document has been constructed by the time the occluder is executed, as they can be moved inside the parent container of the occluded content by the occluder.
+One or more DOM elements containing user functionality required to reveal the occluded content (e.g. a payment button and surrounding DIV) can be made visible using the 'display' [[action|Actions]]. 
 
-This facilitates inserting elements used to control revealing the occluded content (e.g. a payment button and surrounding DIV) if (for example) the occluded content is being dynamically inserted by a content management system.
+They can be located anywhere in the DOM, providing they have been included by the time the occluder script is executed.  They should be loaded initially with display:none;
 
-As you will probably want to occlude the document before the page is fully loaded and the non-occluded content shown to the user, the script to call the occluder might be included in the document body shortly after the final closing tag of any parent container containerSelectors.
+The display action can move the elements inside the parent container of the occluded content. This facilitates inserting elements used to control revealing the occluded content if (for example) the occluded content is being dynamically inserted by a content management system.
 
-Any element that is to be moved into the parent container via a 'display' action must be included in the DOM before the point that the occluder script is called.
-
+You will probably want to occlude the document before the page is fully loaded, and the non-occluded content shown to the user.   The script to call the occluder might be included in the document body shortly after the final closing tag of any occluded content parent containerSelectors.
 
