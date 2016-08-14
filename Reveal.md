@@ -4,7 +4,9 @@ As content is occluded, the removed content is stored.
 
 The call to OCCLUDER.occlude() returns a function which is used to reveal the occluded content.
 
-TODO: Allow ditching of content
+A custom function can be executed after the occluded content has been restored, e.g. to update a charting engine to reflect restored data provider arrays.
+
+The function is passed to the occluder via the afterReveal property of the occluder settings object.
 
 It is recommended that OCCLUDER.occlude is called from within an anonymous closure, if revealing it should not be trivial.  i.e. Don't store the returned function somewhere easily and consistently accessible from the javascript global namespace.
 
@@ -52,3 +54,5 @@ For example, towards the end of the sample automatically executed anonymous func
     }
 })();
 ```
+
+TODO: Allow ditching of content
