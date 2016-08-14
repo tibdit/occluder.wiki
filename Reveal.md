@@ -8,6 +8,8 @@ TODO: Allow ditching of content
 
 It is recommended that OCCLUDER.occlude is called from within an anonymous closure, if revealing it should not be trivial.  i.e. Don't store the returned function somewhere easily and consistently accessible from the javascript global namespace.
 
+Typically, the revealer function will be called via a callback from the library used to gate access to the occluded content.
+
 For example, towards the end of the sample automatically executed anonymous function below, the revealer function returned from the call to OCCLUDER.occlude(); is within an anonymous closure.
 
 ```js
